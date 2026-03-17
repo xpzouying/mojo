@@ -9,13 +9,13 @@ allowed-tools: Read, Write, Edit, Glob, Grep, Bash(git *), Bash(mkdir *), Bash(l
 
 ## 动态上下文
 
-- 笔记根目录：!`cat ~/.mojo-notes-path`
+- 笔记根目录：!`cat ~/.config/mojo-notes/path`
 - 当前日期：!`date +%Y%m%d`
 - 年月：!`date +%Y%m`
 - 短日期（YYMMDD）：!`date +%y%m%d`
 - 月日（MMDD）：!`date +%m%d`
-- 仓库状态：!`cd "$(cat ~/.mojo-notes-path)" && git status --short 2>/dev/null || echo "未初始化"`
-- 当前分支：!`cd "$(cat ~/.mojo-notes-path)" && git branch --show-current 2>/dev/null || echo "unknown"`
+- 仓库状态：!`cd "$(cat ~/.config/mojo-notes/path)" && git status --short 2>/dev/null || echo "未初始化"`
+- 当前分支：!`cd "$(cat ~/.config/mojo-notes/path)" && git branch --show-current 2>/dev/null || echo "unknown"`
 
 ## 功能路由
 

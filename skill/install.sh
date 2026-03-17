@@ -6,8 +6,10 @@ NOTES_DIR="$(cd "$SCRIPT_DIR/../.." && pwd)"
 SKILL_NAME="mojo-notes"
 
 # Write path config
-echo "$NOTES_DIR" > "$HOME/.mojo-notes-path"
-echo "✓ 笔记路径已写入 ~/.mojo-notes-path"
+CONFIG_DIR="$HOME/.config/mojo-notes"
+mkdir -p "$CONFIG_DIR"
+echo "$NOTES_DIR" > "$CONFIG_DIR/path"
+echo "✓ 笔记路径已写入 ~/.config/mojo-notes/path"
 
 # Create symlink
 mkdir -p "$HOME/.claude/skills"

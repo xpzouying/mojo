@@ -38,8 +38,10 @@ fi
 echo -e "${GREEN}✓${NC} 安装 skill 到 $SKILL_DEST/"
 
 # 3. Write path config
-echo "$MOJO_NOTES_DIR" > "$HOME/.mojo-notes-path"
-echo -e "${GREEN}✓${NC} 写入路径配置到 ~/.mojo-notes-path"
+CONFIG_DIR="$HOME/.config/mojo-notes"
+mkdir -p "$CONFIG_DIR"
+echo "$MOJO_NOTES_DIR" > "$CONFIG_DIR/path"
+echo -e "${GREEN}✓${NC} 写入路径配置到 ~/.config/mojo-notes/path"
 
 # 4. Create symlink to ~/.claude/skills/
 mkdir -p "$HOME/.claude/skills"
